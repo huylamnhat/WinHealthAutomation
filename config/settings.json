@@ -1,0 +1,9 @@
+﻿{
+  "TargetDrive": "C:",
+  "DiskWarningPercent": 15,
+  "Services": [
+    "W32Time",
+    "Spooler",
+    "WinRM"
+  ]
+}

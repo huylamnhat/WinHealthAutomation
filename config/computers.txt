@@ -1,0 +1,3 @@
+﻿DC-01.lab.local
+SRV-01.lab.local
+CLI-01.lab.local
